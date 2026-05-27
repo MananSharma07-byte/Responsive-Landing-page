@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkillCraft Technology | Creative Digital Agency</title>
+    <!-- Meta Description for SEO -->
+    <meta name="description" content="SkillCraft Technology is a premium creative digital agency crafting cutting-edge websites, interactive UI/UX designs, and modern brand experiences.">
+    
+    <!-- Google Fonts: Outfit (headings) & Inter (body) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome for Premium Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom Style Sheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- =================固定导航栏 SECTION ================= -->
+    <header class="main-header" id="mainHeader">
+        <div class="container header-container">
+            <a href="#home" class="logo" id="logoLink">
+                <span class="logo-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></span>
+                <span class="logo-text">Skill<span class="highlight">Craft</span></span>
+            </a>
+            
+            <!-- Navigation Links -->
+            <nav class="nav-menu" id="navMenu">
+                <ul>
+                    <li><a href="#home" class="nav-link active" id="nav-home">Home</a></li>
+                    <li><a href="#services" class="nav-link" id="nav-services">Services</a></li>
+                    <li><a href="#showcase" class="nav-link" id="nav-showcase">Showcase</a></li>
+                    <li><a href="#about" class="nav-link" id="nav-about">About Us</a></li>
+                    <li><a href="#contact" class="nav-link" id="nav-contact">Contact</a></li>
+                </ul>
+            </nav>
+            
+            <!-- CTA & Burger Toggle -->
+            <div class="header-actions">
+                <a href="#contact" class="btn btn-nav" id="navCta">Get Started</a>
+                <button class="burger-menu" id="burgerToggle" aria-label="Toggle menu">
+                    <span class="bar bar-1"></span>
+                    <span class="bar bar-2"></span>
+                    <span class="bar bar-3"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ================= HERO SECTION ================= -->
+    <section class="hero-section" id="home">
+        <div class="container hero-container">
+            <div class="hero-content reveal">
+                <h1 class="hero-title">Crafting Beautiful &amp; <span class="highlight">Interactive</span> Digital Products</h1>
+                <p class="hero-subtitle">We design and develop websites, UI/UX interfaces, and digital identities designed to elevate your brand presence globally.</p>
+                <div class="hero-actions">
+                    <a href="#showcase" class="btn btn-primary" id="heroBtnExplore">
+                        Explore Work <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                    <a href="#services" class="btn btn-secondary" id="heroBtnServices">Our Services</a>
+                </div>
+            </div>
+            
+            <div class="hero-visual reveal delay-2">
+                <div class="visual-container">
+                    <img src="assets/hero.png" alt="Futuristic Tech Abstract" class="hero-img">
+                </div>
+            </div>
+        </div>
+        <a href="#services" class="scroll-down-arrow" aria-label="Scroll to services">
+            <i class="fa-solid fa-chevron-down"></i>
+        </a>
+    </section>
+
+    <!-- ================= SERVICES SECTION ================= -->
+    <section class="services-section" id="services">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="sub-heading">What We Do</span>
+                <h2 class="section-title">Our Premium Services</h2>
+                <p class="section-description">We combine standard cutting-edge web engineering with captivating design methodologies to deliver unparalleled web experiences.</p>
+            </div>
+
+            <div class="services-grid">
+                <!-- Card 1 -->
+                <div class="service-card reveal">
+                    <div class="service-icon-box">
+                        <i class="fa-solid fa-cubes"></i>
+                    </div>
+                    <h3 class="service-card-title">Creative UI/UX Design</h3>
+                    <p class="service-card-text">Bespoke layouts and wireframes, tailored around human intuition, built to deliver fluid navigation and flawless interactivity.</p>
+                    <a href="#contact" class="service-link">Learn more <i class="fa-solid fa-chevron-right"></i></a>
+                </div>
+                <!-- Card 2 -->
+                <div class="service-card reveal delay-1">
+                    <div class="service-icon-box">
+                        <i class="fa-solid fa-code"></i>
+                    </div>
+                    <h3 class="service-card-title">Modern Web Development</h3>
+                    <p class="service-card-text">Pixel-perfect frontend construction integrated with smooth scrolling transitions and robust layout architectures.</p>
+                    <a href="#contact" class="service-link">Learn more <i class="fa-solid fa-chevron-right"></i></a>
+                </div>
+                <!-- Card 3 -->
+                <div class="service-card reveal delay-2">
+                    <div class="service-icon-box">
+                        <i class="fa-solid fa-chart-line"></i>
+                    </div>
+                    <h3 class="service-card-title">SEO &amp; Brand Strategy</h3>
+                    <p class="service-card-text">High-performance search rankings combined with bold branding tactics, helping your brand stand out amidst online competition.</p>
+                    <a href="#contact" class="service-link">Learn more <i class="fa-solid fa-chevron-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= PORTFOLIO / SHOWCASE SECTION ================= -->
+    <section class="showcase-section" id="showcase">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="sub-heading">Our Gallery</span>
+                <h2 class="section-title">Crafted Masterpieces</h2>
+                <p class="section-description">Take an interactive look at some of our hand-picked design and development products created for modern clients.</p>
+            </div>
+
+            <!-- Filter Buttons -->
+            <div class="portfolio-filters reveal">
+                <button class="filter-btn active" data-filter="all" id="filterBtnAll">All Projects</button>
+                <button class="filter-btn" data-filter="design" id="filterBtnDesign">UI/UX Design</button>
+                <button class="filter-btn" data-filter="web" id="filterBtnWeb">Web Dev</button>
+                <button class="filter-btn" data-filter="branding" id="filterBtnBrand">Branding</button>
+            </div>
+
+            <!-- Portfolio Grid -->
+            <div class="portfolio-grid">
+                <!-- Project 1 -->
+                <div class="portfolio-item show reveal" data-category="design">
+                    <div class="portfolio-card">
+                        <div class="portfolio-img-box img-purple">
+                            <i class="fa-solid fa-palette portfolio-icon"></i>
+                        </div>
+                        <div class="portfolio-info">
+                            <span class="project-category">UI/UX Design</span>
+                            <h3 class="project-title">Sphere Dashboard</h3>
+                            <p class="project-desc">A premium dark-themed 3D analytics dashboard with interactive widgets.</p>
+                            <a href="#contact" class="btn-project-view"><i class="fa-solid fa-eye"></i> View details</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 2 -->
+                <div class="portfolio-item show reveal delay-1" data-category="web">
+                    <div class="portfolio-card">
+                        <div class="portfolio-img-box img-blue">
+                            <i class="fa-solid fa-terminal portfolio-icon"></i>
+                        </div>
+                        <div class="portfolio-info">
+                            <span class="project-category">Web Development</span>
+                            <h3 class="project-title">Nova SaaS Platform</h3>
+                            <p class="project-desc">A highly responsive SaaS product interface built with fluid layouts.</p>
+                            <a href="#contact" class="btn-project-view"><i class="fa-solid fa-eye"></i> View details</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 3 -->
+                <div class="portfolio-item show reveal delay-2" data-category="branding">
+                    <div class="portfolio-card">
+                        <div class="portfolio-img-box img-pink">
+                            <i class="fa-solid fa-bullhorn portfolio-icon"></i>
+                        </div>
+                        <div class="portfolio-info">
+                            <span class="project-category">Branding</span>
+                            <h3 class="project-title">Apex Brand Identity</h3>
+                            <p class="project-desc">A minimalist brand guidelines redesign utilizing bold visual layouts.</p>
+                            <a href="#contact" class="btn-project-view"><i class="fa-solid fa-eye"></i> View details</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 4 -->
+                <div class="portfolio-item show reveal" data-category="web">
+                    <div class="portfolio-card">
+                        <div class="portfolio-img-box img-cyan">
+                            <i class="fa-solid fa-laptop-code portfolio-icon"></i>
+                        </div>
+                        <div class="portfolio-info">
+                            <span class="project-category">Web Development</span>
+                            <h3 class="project-title">Quantum E-Commerce</h3>
+                            <p class="project-desc">Speed-optimized premium retail shopping app featuring responsive layouts.</p>
+                            <a href="#contact" class="btn-project-view"><i class="fa-solid fa-eye"></i> View details</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 5 -->
+                <div class="portfolio-item show reveal delay-1" data-category="design">
+                    <div class="portfolio-card">
+                        <div class="portfolio-img-box img-violet">
+                            <i class="fa-solid fa-mobile-screen portfolio-icon"></i>
+                        </div>
+                        <div class="portfolio-info">
+                            <span class="project-category">UI/UX Design</span>
+                            <h3 class="project-title">Helios Smart App</h3>
+                            <p class="project-desc">Frictionless smart home interface design for mobile viewports.</p>
+                            <a href="#contact" class="btn-project-view"><i class="fa-solid fa-eye"></i> View details</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 6 -->
+                <div class="portfolio-item show reveal delay-2" data-category="branding">
+                    <div class="portfolio-card">
+                        <div class="portfolio-img-box img-amber">
+                            <i class="fa-solid fa-circle-nodes portfolio-icon"></i>
+                        </div>
+                        <div class="portfolio-info">
+                            <span class="project-category">Branding</span>
+                            <h3 class="project-title">Vortex Rebrand</h3>
+                            <p class="project-desc">Modern, static visual aesthetics and guidelines for a startup.</p>
+                            <a href="#contact" class="btn-project-view"><i class="fa-solid fa-eye"></i> View details</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= ABOUT / STATS SECTION ================= -->
+    <section class="about-section" id="about">
+        <div class="about-background-glow"></div>
+        <div class="container about-container">
+            <div class="about-content reveal">
+                <span class="sub-heading">About SkillCraft</span>
+                <h2 class="section-title">We Craft Experiences That Command Attention</h2>
+                <p class="about-text">At SkillCraft Technology, we believe that modern websites should be more than static billboards. They should be responsive, tactile experiences that captivate readers. Our dedicated team of creators, engineers, and brand strategists construct digital touchpoints designed for peak performance.</p>
+                <p class="about-text">We build with an unwavering eye on details, modern accessibility criteria, and high-converting performance frameworks. When you work with us, you are investing in excellence.</p>
+                
+                <div class="about-actions">
+                    <a href="#contact" class="btn btn-primary">Partner With Us</a>
+                </div>
+            </div>
+
+            <div class="about-stats-grid reveal delay-2">
+                <!-- Stat Card 1 -->
+                <div class="stat-card">
+                    <div class="stat-num">150</div>
+                    <span class="stat-plus">+</span>
+                    <p class="stat-label">Projects Completed</p>
+                </div>
+                <!-- Stat Card 2 -->
+                <div class="stat-card">
+                    <div class="stat-num">99</div>
+                    <span class="stat-plus">%</span>
+                    <p class="stat-label">Client Satisfaction</p>
+                </div>
+                <!-- Stat Card 3 -->
+                <div class="stat-card">
+                    <div class="stat-num">12</div>
+                    <span class="stat-plus">M+</span>
+                    <p class="stat-label">Lines of Code</p>
+                </div>
+                <!-- Stat Card 4 -->
+                <div class="stat-card">
+                    <div class="stat-num">24</div>
+                    <span class="stat-plus">/7</span>
+                    <p class="stat-label">Support Response</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= CONTACT SECTION ================= -->
+    <section class="contact-section" id="contact">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="sub-heading">Get in Touch</span>
+                <h2 class="section-title">Ready to Start a Project?</h2>
+                <p class="section-description">Reach out to us today. Share your idea, and let's craft something amazing together.</p>
+            </div>
+
+            <div class="contact-wrapper">
+                <!-- Info cards -->
+                <div class="contact-info reveal">
+                    <h3 class="info-title">Contact Information</h3>
+                    <p class="info-text">Have questions or want to collaborate? Connect with our team directly.</p>
+                    
+                    <div class="info-items">
+                        <div class="info-item">
+                            <div class="info-icon"><i class="fa-solid fa-envelope"></i></div>
+                            <div>
+                                <span class="info-label">Email Us</span>
+                                <a href="mailto:hello@skillcraft.tech" class="info-val">hello@skillcraft.tech</a>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <div class="info-icon"><i class="fa-solid fa-phone"></i></div>
+                            <div>
+                                <span class="info-label">Call Us</span>
+                                <a href="tel:+1234567890" class="info-val">+1 (234) 567-890</a>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <div class="info-icon"><i class="fa-solid fa-location-dot"></i></div>
+                            <div>
+                                <span class="info-label">Our Studio</span>
+                                <span class="info-val">Silicon Valley, California</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="social-links-box">
+                        <span class="social-title">Follow Our Craft</span>
+                        <div class="social-links">
+                            <a href="#" class="social-link-btn" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+                            <a href="#" class="social-link-btn" aria-label="Github"><i class="fa-brands fa-github"></i></a>
+                            <a href="#" class="social-link-btn" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                            <a href="#" class="social-link-btn" aria-label="Dribbble"><i class="fa-brands fa-dribbble"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="contact-form-box reveal delay-1">
+                    <form id="contactForm" onsubmit="event.preventDefault();" class="contact-form" novalidate>
+                        <div class="form-row">
+                            <div class="input-group">
+                                <label for="contactName" class="form-label">Full Name</label>
+                                <input type="text" id="contactName" placeholder="e.g. John Doe" autocomplete="name" class="form-control">
+                            </div>
+                            <div class="input-group">
+                                <label for="contactEmail" class="form-label">Email Address</label>
+                                <input type="email" id="contactEmail" placeholder="e.g. john@example.com" autocomplete="email" class="form-control">
+                            </div>
+                        </div>
+                        <div class="input-group">
+                            <label for="contactSubject" class="form-label">Subject</label>
+                            <input type="text" id="contactSubject" placeholder="e.g. Web Development Project" class="form-control">
+                        </div>
+                        <div class="input-group">
+                            <label for="contactMessage" class="form-label">Project Details</label>
+                            <textarea id="contactMessage" rows="5" placeholder="Describe your vision or project requirements..." class="form-control"></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary btn-submit" id="contactSubmitBtn">
+                            <span>Send Message</span>
+                            <i class="fa-solid fa-paper-plane"></i>
+                        </button>
+                    </form>
+                    <div class="form-success-message" id="formSuccess">
+                        <div class="success-icon"><i class="fa-solid fa-circle-check"></i></div>
+                        <div class="success-text-content">
+                            <h3>Thank you!</h3>
+                            <p>Your message has been sent successfully. Our creative team will get back to you shortly.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= FOOTER SECTION ================= -->
+    <footer class="main-footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <a href="#home" class="logo">
+                    <span class="logo-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></span>
+                    <span class="logo-text">Skill<span class="highlight">Craft</span></span>
+                </a>
+                <p class="brand-tagline">Crafting pixel-perfect, responsive web solutions to fuel business growth and wow users.</p>
+            </div>
+            
+            <div class="footer-links-grid">
+                <div class="footer-col">
+                    <h4 class="col-title">Navigation</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#showcase">Showcase</a></li>
+                        <li><a href="#about">About</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 class="col-title">Services</h4>
+                    <ul>
+                        <li><a href="#services">UI/UX Design</a></li>
+                        <li><a href="#services">Web Development</a></li>
+                        <li><a href="#services">Brand Strategy</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <div class="container footer-bottom-container">
+                <p class="copyright">&copy; <span id="currentYear">2026</span> SkillCraft Technology. All Rights Reserved.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom JavaScript File -->
+    <script src="script.js"></script>
+</body>
+</html>
